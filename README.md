@@ -22,4 +22,4 @@ No accounts and no tracking. Progress and settings save only in the player's own
 
 ## License
 
-Prototypes by Jesse Rogers, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Sources for every research claim are listed inside each lesson under Settings, then About and sources.
+Prototypes by Jesse Rogers, made with AI assistance. License pending. Sources for every research claim are listed inside each lesson under Settings, then About and sources.

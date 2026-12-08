@@ -449,7 +449,7 @@ const PE = (() => {
       const n = nums.length ? ' [' + nums.join(', ') + ']' : '';
       return '• ' + c.q + '\n  ' + c.a + n;
     });
-    return cfg.name + ' cheat sheet\n\n' + lines.join('\n\n') + (refs.length ? '\n\nReferences\n' + refs.map((r, i) => (i + 1) + '. ' + r).join('\n') : '') + '\n\nCC BY 4.0 · Jesse Rogers';
+    return cfg.name + ' cheat sheet\n\n' + lines.join('\n\n') + (refs.length ? '\n\nReferences\n' + refs.map((r, i) => (i + 1) + '. ' + r).join('\n') : '') + '\n\nPrototype by Jesse Rogers, made with AI assistance. License pending.\nSource: https://rogersmath.github.io/proposed/myth-or-method.html';
   }
   async function copy(text, statusEl) {
     try { await navigator.clipboard.writeText(text); statusEl.textContent = 'Copied.'; say('Copied to clipboard.'); play('good'); return true; }
@@ -506,7 +506,7 @@ const PE = (() => {
       a.access ? h('p', null, a.access) : null,
       h('h3', { style: 'font-size:1.0625rem' }, 'Sources'),
       h('ol', { style: 'margin:0;padding-left:1.3em;display:grid;gap:6px' }, a.sources.map(s => h('li', null, s.ref, ' ', h('a', { href: s.url, target: '_blank', rel: 'noopener' }, s.link || 'Open source')))),
-      h('p', { class: 'small muted' }, 'Prototype by Jesse Rogers. Licensed CC BY 4.0. Sample people and course files are fictional.')
+      h('p', { class: 'small muted' }, 'Prototype by Jesse Rogers, made with AI assistance. License pending. Sample people and course files are fictional.')
     ], [btn('Back to settings', openSettings)]);
   }
 
